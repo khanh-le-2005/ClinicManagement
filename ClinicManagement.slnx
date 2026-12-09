@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="ClinicManagement.Core/ClinicManagement.Core.csproj" />
+  <Project Path="ClinicManagement.Data/ClinicManagement.Data.csproj" />
+  <Project Path="ClinicManagement.UI/ClinicManagement.UI.csproj" />
+  <Project Path="TestProject1/ClinicManagement.Tests.csproj" Id="4652da98-2024-460f-88bb-a936d8c34b6b" />
+</Solution>
